@@ -1,0 +1,15 @@
+torch
+monai
+nibabel
+einops
+numpy
+scipy
+pandas
+tqdm
+transformers>=4.44
+peft>=0.11
+accelerate
+nltk
+rouge_score
+# optional, Linux + NVIDIA GPU only (4-bit loading):
+# bitsandbytes
